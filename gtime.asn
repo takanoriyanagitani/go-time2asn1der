@@ -1,0 +1,6 @@
+SimpleTime DEFINITIONS ::=
+BEGIN
+
+	GTime ::= GeneralizedTime
+
+END
